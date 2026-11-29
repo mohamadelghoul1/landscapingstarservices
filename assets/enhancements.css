@@ -103,3 +103,6 @@ ol.process-list{list-style:none;margin:0;padding:0}
 .service-icon svg{width:2.4rem;height:2.4rem;display:block}
 
 .footer-col .footer-abn{margin-top:.4rem;font:.72rem var(--mono);letter-spacing:.05em;color:var(--ink-soft)}
+.quote-google{display:flex;align-items:center;gap:.45rem;width:max-content;margin-top:1rem;border-bottom:1px solid rgba(249,247,242,.5);padding-bottom:.2rem;font:.75rem var(--mono);letter-spacing:.04em}
+.quote-google span{color:var(--lime);font-size:.95rem}
+.quote-google:hover{border-color:var(--lime);color:var(--lime)}
