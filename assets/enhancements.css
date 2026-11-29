@@ -106,3 +106,17 @@ ol.process-list{list-style:none;margin:0;padding:0}
 .quote-google{display:flex;align-items:center;gap:.45rem;width:max-content;margin-top:1rem;border-bottom:1px solid rgba(249,247,242,.5);padding-bottom:.2rem;font:.75rem var(--mono);letter-spacing:.04em}
 .quote-google span{color:var(--lime);font-size:.95rem}
 .quote-google:hover{border-color:var(--lime);color:var(--lime)}
+
+/* 8 services: 4 x 2 grid */
+.services-grid{grid-template-columns:repeat(4,1fr)}
+.services-grid .service-card,.services-grid .service-card:nth-child(n){min-height:19rem}
+@media (max-width: 1100px){.services-grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width: 680px){.services-grid{grid-template-columns:1fr}}
+
+/* Specialties checklist */
+.specialties{margin-top:4rem;padding:2.4rem clamp(1.4rem,3vw,2.6rem);background:var(--cream);border:1px solid var(--line)}
+.specialties h3{margin:0 0 1.4rem;font:500 .72rem var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--rust)}
+.specialties ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(15rem,1fr));gap:.9rem 2rem}
+.specialties li{position:relative;padding-left:1.6rem;font:500 1.12rem/1.3 var(--serif);color:var(--ink)}
+.specialties li:before{content:"";position:absolute;left:0;top:.42em;width:.55rem;height:.55rem;border-radius:50%;background:var(--rust)}
+.specialties li:last-child{color:var(--rust)}
